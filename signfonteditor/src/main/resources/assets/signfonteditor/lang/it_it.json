@@ -1,0 +1,11 @@
+{
+	"key.signfonteditor.bigger": "Ingrandisci testo cartelli",
+	"key.signfonteditor.smaller": "Rimpicciolisci testo cartelli",
+	"key.signfonteditor.menu": "Apri impostazioni",
+	"signfonteditor.scale": "Grandezza",
+	"signfonteditor.color": "Colore",
+	"signfonteditor.bold": "Grassetto",
+	"signfonteditor.italic": "Corsivo",
+	"key.categories.signfonteditor": "SignFont Editor",
+	"key.signfonteditor.next_font": "Font successivo"
+}

@@ -1,0 +1,2 @@
+{"required":true,"package":"it.signfonteditor.mixin","compatibilityLevel":"JAVA_21",
+"client":["SignRendererMixin"],"injectors":{"defaultRequire":1}}

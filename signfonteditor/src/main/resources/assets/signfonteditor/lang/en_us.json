@@ -1,0 +1,11 @@
+{
+	"key.signfonteditor.bigger": "Bigger sign text",
+	"key.signfonteditor.smaller": "Smaller sign text",
+	"key.signfonteditor.menu": "Open settings",
+	"signfonteditor.scale": "Size",
+	"signfonteditor.color": "Color",
+	"signfonteditor.bold": "Bold",
+	"signfonteditor.italic": "Italic",
+	"key.categories.signfonteditor": "SignFont Editor",
+	"key.signfonteditor.next_font": "Next font"
+}
